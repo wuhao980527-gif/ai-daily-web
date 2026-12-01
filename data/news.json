@@ -30891,5 +30891,136 @@
         "date": "2026-11"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "44a160",
+        "title": "facebookresearch/faiss",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Faiss\n\nFaiss is a library for efficient similarity search and clustering of dense vectors. It cont",
+        "url": "https://github.com/facebookresearch/faiss",
+        "date": "Recent (Trending)",
+        "stars": 110
+      },
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 236
+      },
+      {
+        "id": "a6f6ce",
+        "title": "openai/whisper",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Whisper\n\n[[Blog]](https://openai.com/blog/whisper)\n[[Paper]](https://arxiv.org/abs/2212.04356)\n[[M",
+        "url": "https://github.com/openai/whisper",
+        "date": "Recent (Trending)",
+        "stars": 658
+      },
+      {
+        "id": "7aed3f",
+        "title": "skypilot-org/skypilot",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://skypilot.ai/#gh-light-mode-only\">\n    <img alt=\"SkyPilot\" src=",
+        "url": "https://github.com/skypilot-org/skypilot",
+        "date": "Recent (Trending)",
+        "stars": 31
+      },
+      {
+        "id": "a4421a",
+        "title": "windmill-labs/windmill",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://www.windmill.dev/\"><img src=\"./imgs/windmill-banner.png\" alt=\"",
+        "url": "https://github.com/windmill-labs/windmill",
+        "date": "Recent (Trending)",
+        "stars": 92
+      },
+      {
+        "id": "3b98e6",
+        "title": "[DeepSeek] Paper page - DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end",
+        "url": "https://huggingface.co/papers/2611.36888",
+        "date": "2026-11"
+      },
+      {
+        "id": "a30c04",
+        "title": "[DeepSeek] Paper page - From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Reinforcement learning (RL) has become an important component in large language models (LLMs). Howev",
+        "url": "https://huggingface.co/papers/2611.30627",
+        "date": "2026-11"
+      },
+      {
+        "id": "d7c74b",
+        "title": "[Meta] Paper page - Revisiting LLMs as Context Engineers",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Aslargelanguagemodels(LLMs)areusedinmoreandmorenewtasks,contextengineeringbecomesafundamentalmethodt",
+        "url": "https://huggingface.co/papers/2611.30494",
+        "date": "2026-11"
+      },
+      {
+        "id": "2cec70",
+        "title": "[DeepSeek] Paper page - LiT: Towards Efficient Training for Continual Learning Intelligence",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user need",
+        "url": "https://huggingface.co/papers/2611.41224",
+        "date": "2026-11"
+      },
+      {
+        "id": "c807c4",
+        "title": "[DeepSeek] Paper page - PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "### Community\n\nstephenchungmh\n\nPocketRL is a memory-efficient, low-cost, open-source repo for traini",
+        "url": "https://huggingface.co/papers/2611.37942",
+        "date": "2026-11"
+      }
+    ]
   }
 ]
