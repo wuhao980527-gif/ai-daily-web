@@ -31022,5 +31022,136 @@
         "date": "2026-11"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "44a160",
+        "title": "facebookresearch/faiss",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Faiss\n\nFaiss is a library for efficient similarity search and clustering of dense vectors. It cont",
+        "url": "https://github.com/facebookresearch/faiss",
+        "date": "Recent (Trending)",
+        "stars": 104
+      },
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 219
+      },
+      {
+        "id": "a6f6ce",
+        "title": "openai/whisper",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Whisper\n\n[[Blog]](https://openai.com/blog/whisper)\n[[Paper]](https://arxiv.org/abs/2212.04356)\n[[M",
+        "url": "https://github.com/openai/whisper",
+        "date": "Recent (Trending)",
+        "stars": 676
+      },
+      {
+        "id": "7aed3f",
+        "title": "skypilot-org/skypilot",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://skypilot.ai/#gh-light-mode-only\">\n    <img alt=\"SkyPilot\" src=",
+        "url": "https://github.com/skypilot-org/skypilot",
+        "date": "Recent (Trending)",
+        "stars": 34
+      },
+      {
+        "id": "a4421a",
+        "title": "windmill-labs/windmill",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://www.windmill.dev/\"><img src=\"./imgs/windmill-banner.png\" alt=\"",
+        "url": "https://github.com/windmill-labs/windmill",
+        "date": "Recent (Trending)",
+        "stars": 85
+      },
+      {
+        "id": "189f9c",
+        "title": "[DeepSeek] Paper page - EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks  \nand",
+        "url": "https://huggingface.co/papers/2611.36464",
+        "date": "2026-11"
+      },
+      {
+        "id": "3b98e6",
+        "title": "[DeepSeek] Paper page - DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end",
+        "url": "https://huggingface.co/papers/2611.36888",
+        "date": "2026-11"
+      },
+      {
+        "id": "b6e002",
+        "title": "[Meta] Paper page - Skill-Venus: Towards Agent-Oriented Skill Search",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, ef",
+        "url": "https://huggingface.co/papers/2611.38132",
+        "date": "2026-11"
+      },
+      {
+        "id": "2cec70",
+        "title": "[DeepSeek] Paper page - LiT: Towards Efficient Training for Continual Learning Intelligence",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user need",
+        "url": "https://huggingface.co/papers/2611.41224",
+        "date": "2026-11"
+      },
+      {
+        "id": "8d05ce",
+        "title": "[Qwen] Paper page - Zero-Data On-Policy Self-Evolution of Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": ".Theupdatedstudentinitializesthenextround.Acrossthreemodelfamiliesandfourcompetitionmathbenchmarks,o",
+        "url": "https://huggingface.co/papers/2612.00577",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
