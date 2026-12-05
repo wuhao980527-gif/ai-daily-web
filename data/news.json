@@ -31284,5 +31284,111 @@
         "date": "2026-11"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "summary": "今日AI领域呈现多维度进展，涵盖4项GitHub动态, 4项Papers动态。",
+    "news": [
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 189
+      },
+      {
+        "id": "431295",
+        "title": "ggml-org/whisper.cpp",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# whisper.cpp\n\n<div align=\"center\">\n\n![whisper.cpp](https://user-images.githubusercontent.com/199129",
+        "url": "https://github.com/ggml-org/whisper.cpp",
+        "date": "Recent (Trending)",
+        "stars": 339
+      },
+      {
+        "id": "4eb75f",
+        "title": "run-llama/llama_index",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# 🗂️ LlamaIndex Framework 🦙\n\n[![PyPI - Downloads](https://img.shields.io/pypi/dm/llama-index)](https",
+        "url": "https://github.com/run-llama/llama_index",
+        "date": "Recent (Trending)",
+        "stars": 135
+      },
+      {
+        "id": "8cdd4a",
+        "title": "qdrant/qdrant",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "## How to interview using this template\n\nOpen ONLY the `shared/` folder within VSCode and in the Ext",
+        "url": "https://github.com/qdrant/qdrant",
+        "date": "Recent (Trending)",
+        "stars": 157
+      },
+      {
+        "id": "18399f",
+        "title": "[DeepSeek] Paper page - PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they m",
+        "url": "https://huggingface.co/papers/2612.00725",
+        "date": "2026-12"
+      },
+      {
+        "id": "3b98e6",
+        "title": "[DeepSeek] Paper page - DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end",
+        "url": "https://huggingface.co/papers/2611.36888",
+        "date": "2026-11"
+      },
+      {
+        "id": "b6e002",
+        "title": "[Meta] Paper page - Skill-Venus: Towards Agent-Oriented Skill Search",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, ef",
+        "url": "https://huggingface.co/papers/2611.38132",
+        "date": "2026-11"
+      },
+      {
+        "id": "8d05ce",
+        "title": "[Qwen] Paper page - Zero-Data On-Policy Self-Evolution of Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": ".Theupdatedstudentinitializesthenextround.Acrossthreemodelfamiliesandfourcompetitionmathbenchmarks,o",
+        "url": "https://huggingface.co/papers/2612.00577",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
