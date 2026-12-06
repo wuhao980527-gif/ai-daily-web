@@ -31390,5 +31390,88 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 1项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 738
+      },
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 185
+      },
+      {
+        "id": "431295",
+        "title": "ggml-org/whisper.cpp",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# whisper.cpp\n\n<div align=\"center\">\n\n![whisper.cpp](https://user-images.githubusercontent.com/199129",
+        "url": "https://github.com/ggml-org/whisper.cpp",
+        "date": "Recent (Trending)",
+        "stars": 344
+      },
+      {
+        "id": "8cdd4a",
+        "title": "qdrant/qdrant",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "## How to interview using this template\n\nOpen ONLY the `shared/` folder within VSCode and in the Ext",
+        "url": "https://github.com/qdrant/qdrant",
+        "date": "Recent (Trending)",
+        "stars": 159
+      },
+      {
+        "id": "4eb75f",
+        "title": "run-llama/llama_index",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# 🗂️ LlamaIndex Framework 🦙\n\n[![PyPI - Downloads](https://img.shields.io/pypi/dm/llama-index)](https",
+        "url": "https://github.com/run-llama/llama_index",
+        "date": "Recent (Trending)",
+        "stars": 120
+      },
+      {
+        "id": "18399f",
+        "title": "[DeepSeek] Paper page - PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they m",
+        "url": "https://huggingface.co/papers/2612.00725",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
