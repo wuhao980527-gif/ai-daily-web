@@ -31568,5 +31568,88 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 1项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 1977
+      },
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 175
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 40
+      },
+      {
+        "id": "431295",
+        "title": "ggml-org/whisper.cpp",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# whisper.cpp\n\n<div align=\"center\">\n\n![whisper.cpp](https://user-images.githubusercontent.com/199129",
+        "url": "https://github.com/ggml-org/whisper.cpp",
+        "date": "Recent (Trending)",
+        "stars": 312
+      },
+      {
+        "id": "ef55ac",
+        "title": "SimplifyJobs/Summer2027-Internships",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Summer 2027 Tech Internships by Pitt CSC & Simplify\n\n  Use this repo to share and keep track of **",
+        "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+        "date": "Recent (Trending)",
+        "stars": 107
+      },
+      {
+        "id": "18399f",
+        "title": "[DeepSeek] Paper page - PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they m",
+        "url": "https://huggingface.co/papers/2612.00725",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
