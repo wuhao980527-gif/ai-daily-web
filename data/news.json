@@ -31651,5 +31651,136 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 2408
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 66
+      },
+      {
+        "id": "6fb084",
+        "title": "PostHog/posthog",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/post",
+        "url": "https://github.com/PostHog/posthog",
+        "date": "Recent (Trending)",
+        "stars": 185
+      },
+      {
+        "id": "a4421a",
+        "title": "windmill-labs/windmill",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://www.windmill.dev/\"><img src=\"./imgs/windmill-banner.png\" alt=\"",
+        "url": "https://github.com/windmill-labs/windmill",
+        "date": "Recent (Trending)",
+        "stars": 242
+      },
+      {
+        "id": "c498b6",
+        "title": "derailed/k9s",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<img src=\"assets/k9s.png\" alt=\"k9s\">\n\n## K9s - Kubernetes CLI To Manage Your Clusters In Style!\n\nK9s",
+        "url": "https://github.com/derailed/k9s",
+        "date": "Recent (Trending)",
+        "stars": 139
+      },
+      {
+        "id": "18399f",
+        "title": "[DeepSeek] Paper page - PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act\n\n## Abstract",
+        "url": "https://huggingface.co/papers/2612.00725",
+        "date": "2026-12"
+      },
+      {
+        "id": "fe1d9d",
+        "title": "[DeepSeek] Paper page - Three Types of Cost-Aware LLM Routing",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Three Types of Cost-Aware LLM Routing\n\nGuannan Lai\n\n on Dec 8\n\nLAMDA-Routing-Lab\n\nLAMDA-Ro",
+        "url": "https://huggingface.co/papers/2612.07500",
+        "date": "2026-12"
+      },
+      {
+        "id": "b9902f",
+        "title": "[DeepSeek] Paper page - Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Evaluating Open-Ended Decision-Making with LLM-as-Environment\n\nCaroline Choi\n\nStanford Uni",
+        "url": "https://huggingface.co/papers/2612.02437",
+        "date": "2026-12"
+      },
+      {
+        "id": "102753",
+        "title": "[DeepSeek] Paper page - Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Knowledge Circuits for Knowledge Manipulation in Large Language Models\n\nNingyu Zhang\n\nTong",
+        "url": "https://huggingface.co/papers/2612.09775",
+        "date": "2026-12"
+      },
+      {
+        "id": "b1a13e",
+        "title": "[DeepSeek] Paper page - Rethinking Text-First Pretraining for Audio Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Rethinking Text-First Pretraining for Audio Language Models\n\njoosunglee\n\nHyperCLOVA X\n\nnav",
+        "url": "https://huggingface.co/papers/2612.06721",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
