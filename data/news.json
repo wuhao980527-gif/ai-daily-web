@@ -31827,5 +31827,110 @@
         "stars": 239
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "summary": "今日AI领域呈现多维度进展，涵盖3项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 2610
+      },
+      {
+        "id": "c498b6",
+        "title": "derailed/k9s",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<img src=\"assets/k9s.png\" alt=\"k9s\">\n\n## K9s - Kubernetes CLI To Manage Your Clusters In Style!\n\nK9s",
+        "url": "https://github.com/derailed/k9s",
+        "date": "Recent (Trending)",
+        "stars": 134
+      },
+      {
+        "id": "845e54",
+        "title": "activepieces/activepieces",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a\n    target=\"_blank\"\n    href=\"https://activepieces.com\"\n  >\n    <img\n      ",
+        "url": "https://github.com/activepieces/activepieces",
+        "date": "Recent (Trending)",
+        "stars": 160
+      },
+      {
+        "id": "e24b71",
+        "title": "[DeepSeek] Paper page - Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning\n\n## Abstract\n",
+        "url": "https://huggingface.co/papers/2612.11190",
+        "date": "2026-12"
+      },
+      {
+        "id": "4e777d",
+        "title": "[DeepSeek] Paper page - JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models\n\nShi-Yu Tian\n\njingdong\n\nji",
+        "url": "https://huggingface.co/papers/2612.16321",
+        "date": "2026-12"
+      },
+      {
+        "id": "336593",
+        "title": "[DeepSeek] Paper page - OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# OpticsLab: Can LLM Agents Run Laboratory Experiments?\n\nHongjin Qian\n\nBeijing Academy of Ar",
+        "url": "https://huggingface.co/papers/2612.13082",
+        "date": "2026-12"
+      },
+      {
+        "id": "e5bbd9",
+        "title": "[DeepSeek] Paper page - Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Langua",
+        "url": "https://huggingface.co/papers/2612.12407",
+        "date": "2026-12"
+      },
+      {
+        "id": "b9902f",
+        "title": "[DeepSeek] Paper page - Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Evaluating Open-Ended Decision-Making with LLM-as-Environment\n\nCaroline Choi\n\nStanford Uni",
+        "url": "https://huggingface.co/papers/2612.02437",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
