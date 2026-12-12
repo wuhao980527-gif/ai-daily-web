@@ -31932,5 +31932,136 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 2684
+      },
+      {
+        "id": "845e54",
+        "title": "activepieces/activepieces",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a\n    target=\"_blank\"\n    href=\"https://activepieces.com\"\n  >\n    <img\n      ",
+        "url": "https://github.com/activepieces/activepieces",
+        "date": "Recent (Trending)",
+        "stars": 167
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 72
+      },
+      {
+        "id": "c498b6",
+        "title": "derailed/k9s",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<img src=\"assets/k9s.png\" alt=\"k9s\">\n\n## K9s - Kubernetes CLI To Manage Your Clusters In Style!\n\nK9s",
+        "url": "https://github.com/derailed/k9s",
+        "date": "Recent (Trending)",
+        "stars": 129
+      },
+      {
+        "id": "b60ed0",
+        "title": "baserow/baserow",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "## Baserow: the open-source no-code platform for your data, AI agents, and apps\n\nBaserow is an open-",
+        "url": "https://github.com/baserow/baserow",
+        "date": "Recent (Trending)",
+        "stars": 114
+      },
+      {
+        "id": "4e777d",
+        "title": "[DeepSeek] Paper page - JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models\n\nShi-Yu Tian\n\njingdong\n\nji",
+        "url": "https://huggingface.co/papers/2612.16321",
+        "date": "2026-12"
+      },
+      {
+        "id": "336593",
+        "title": "[DeepSeek] Paper page - OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# OpticsLab: Can LLM Agents Run Laboratory Experiments?\n\nHongjin Qian\n\nBeijing Academy of Ar",
+        "url": "https://huggingface.co/papers/2612.13082",
+        "date": "2026-12"
+      },
+      {
+        "id": "e5bbd9",
+        "title": "[DeepSeek] Paper page - Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Langua",
+        "url": "https://huggingface.co/papers/2612.12407",
+        "date": "2026-12"
+      },
+      {
+        "id": "b9902f",
+        "title": "[DeepSeek] Paper page - Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Evaluating Open-Ended Decision-Making with LLM-as-Environment\n\nCaroline Choi\n\nStanford Uni",
+        "url": "https://huggingface.co/papers/2612.02437",
+        "date": "2026-12"
+      },
+      {
+        "id": "5a7c8c",
+        "title": "[DeepSeek] Paper page - How to Train a Frontier LLM-based ASR Model",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# How to Train a Frontier LLM-based ASR Model\n\nNiels Rogge\n\n on Dec 11\n\nApple\n\napple\n\nUpvote",
+        "url": "https://huggingface.co/papers/2612.15931",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
