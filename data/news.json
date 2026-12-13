@@ -32063,5 +32063,136 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 5项Papers动态。",
+    "news": [
+      {
+        "id": "e342fe",
+        "title": "Infisical/infisical",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logona",
+        "url": "https://github.com/Infisical/infisical",
+        "date": "Recent (Trending)",
+        "stars": 2254
+      },
+      {
+        "id": "5fc099",
+        "title": "NVIDIA/Megatron-LM",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n\nMegatron-LM and Megatron Core",
+        "url": "https://github.com/NVIDIA/Megatron-LM",
+        "date": "Recent (Trending)",
+        "stars": 95
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 73
+      },
+      {
+        "id": "845e54",
+        "title": "activepieces/activepieces",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a\n    target=\"_blank\"\n    href=\"https://activepieces.com\"\n  >\n    <img\n      ",
+        "url": "https://github.com/activepieces/activepieces",
+        "date": "Recent (Trending)",
+        "stars": 165
+      },
+      {
+        "id": "f26965",
+        "title": "PaperMC/Paper",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "Paper [![Version](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fartifactory.pape",
+        "url": "https://github.com/PaperMC/Paper",
+        "date": "Recent (Trending)",
+        "stars": 35
+      },
+      {
+        "id": "336593",
+        "title": "[DeepSeek] Paper page - OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# OpticsLab: Can LLM Agents Run Laboratory Experiments?\n\nHongjin Qian\n\nBeijing Academy of Ar",
+        "url": "https://huggingface.co/papers/2612.13082",
+        "date": "2026-12"
+      },
+      {
+        "id": "e5bbd9",
+        "title": "[DeepSeek] Paper page - Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Langua",
+        "url": "https://huggingface.co/papers/2612.12407",
+        "date": "2026-12"
+      },
+      {
+        "id": "5a7c8c",
+        "title": "[DeepSeek] Paper page - How to Train a Frontier LLM-based ASR Model",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Image 1: Hugging Face's logoHugging Face\n\nSearch models, datasets, users...Ctrl K\n*   Models\n*   Dat",
+        "url": "https://huggingface.co/papers/2612.15931",
+        "date": "2026-12"
+      },
+      {
+        "id": "102753",
+        "title": "[DeepSeek] Paper page - Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Knowledge Circuits for Knowledge Manipulation in Large Language Models\n\nNingyu Zhang\n\nTong",
+        "url": "https://huggingface.co/papers/2612.09775",
+        "date": "2026-12"
+      },
+      {
+        "id": "74e940",
+        "title": "[DeepSeek] Paper page - Training Language Models to Orchestrate Their Own Exploration",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Training Language Models to Orchestrate Their Own Exploration\n\n## Abstract\n\nA two-stage tr",
+        "url": "https://huggingface.co/papers/2612.13552",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
