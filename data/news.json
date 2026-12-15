@@ -32325,5 +32325,112 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "5fc099",
+        "title": "NVIDIA/Megatron-LM",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n\nMegatron-LM and Megatron Core",
+        "url": "https://github.com/NVIDIA/Megatron-LM",
+        "date": "Recent (Trending)",
+        "stars": 123
+      },
+      {
+        "id": "4206d1",
+        "title": "antoniaci/blackbird",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption><",
+        "url": "https://github.com/antoniaci/blackbird",
+        "date": "Recent (Trending)",
+        "stars": 751
+      },
+      {
+        "id": "e98709",
+        "title": "openai/openai-cookbook",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/image",
+        "url": "https://github.com/openai/openai-cookbook",
+        "date": "Recent (Trending)",
+        "stars": 417
+      },
+      {
+        "id": "f26965",
+        "title": "PaperMC/Paper",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "Paper [![Version](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fartifactory.pape",
+        "url": "https://github.com/PaperMC/Paper",
+        "date": "Recent (Trending)",
+        "stars": 39
+      },
+      {
+        "id": "c0efce",
+        "title": "Unstructured-IO/unstructured",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h3 align=\"center\">\n  <img\n    src=\"https://raw.githubusercontent.com/Unstructured-IO/unstructured/m",
+        "url": "https://github.com/Unstructured-IO/unstructured",
+        "date": "Recent (Trending)",
+        "stars": 116
+      },
+      {
+        "id": "e24b71",
+        "title": "[DeepSeek] Paper page - Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning\n\n## Abstract\n",
+        "url": "https://huggingface.co/papers/2612.11190",
+        "date": "2026-12"
+      },
+      {
+        "id": "54bbb8",
+        "title": "[DeepSeek] Paper page - Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\narxiv:2612.11050\n\n# Ground3: Large Multimodal Model for Grounded Detection across Optical, S",
+        "url": "https://user_name:token@huggingface.co/papers/2612.11050",
+        "date": "2026-12"
+      },
+      {
+        "id": "e5bbd9",
+        "title": "[DeepSeek] Paper page - Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Langua",
+        "url": "https://huggingface.co/papers/2612.12407",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
