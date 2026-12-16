@@ -32432,5 +32432,112 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "e98709",
+        "title": "openai/openai-cookbook",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/image",
+        "url": "https://github.com/openai/openai-cookbook",
+        "date": "Recent (Trending)",
+        "stars": 616
+      },
+      {
+        "id": "4206d1",
+        "title": "antoniaci/blackbird",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption><",
+        "url": "https://github.com/antoniaci/blackbird",
+        "date": "Recent (Trending)",
+        "stars": 812
+      },
+      {
+        "id": "5fc099",
+        "title": "NVIDIA/Megatron-LM",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n\nMegatron-LM and Megatron Core",
+        "url": "https://github.com/NVIDIA/Megatron-LM",
+        "date": "Recent (Trending)",
+        "stars": 134
+      },
+      {
+        "id": "d948be",
+        "title": "datahub-project/datahub",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://datahub.com/?utm_source=github&utm_medium=readme&utm_campaign=",
+        "url": "https://github.com/datahub-project/datahub",
+        "date": "Recent (Trending)",
+        "stars": 60
+      },
+      {
+        "id": "c0efce",
+        "title": "Unstructured-IO/unstructured",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h3 align=\"center\">\n  <img\n    src=\"https://raw.githubusercontent.com/Unstructured-IO/unstructured/m",
+        "url": "https://github.com/Unstructured-IO/unstructured",
+        "date": "Recent (Trending)",
+        "stars": 137
+      },
+      {
+        "id": "7e74eb",
+        "title": "[Qwen] Paper page - InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Hugging Face's logo\n\nWebsite\n\nCommunity\n\nSolutions\n\n# InnovatorVL-v2: A Multimodal Large Language Mo",
+        "url": "https://huggingface.co/papers/2612.21257",
+        "date": "2026-12"
+      },
+      {
+        "id": "5a7c8c",
+        "title": "[DeepSeek] Paper page - How to Train a Frontier LLM-based ASR Model",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Image 1: Hugging Face's logoHugging Face\n\nSearch models, datasets, users...Ctrl K\n*   Models\n*   Dat",
+        "url": "https://huggingface.co/papers/2612.15931",
+        "date": "2026-12"
+      },
+      {
+        "id": "0ff862",
+        "title": "[DeepSeek] Paper page - Config2Weights: Generating LLM Initializations from Architecture Configurations",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Config2Weights: Generating LLM Initializations from Architecture Configurations\n\nsoro bedi",
+        "url": "https://huggingface.co/papers/2612.18451",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
