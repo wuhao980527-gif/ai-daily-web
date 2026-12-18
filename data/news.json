@@ -32610,5 +32610,112 @@
         "stars": 146
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "e98709",
+        "title": "openai/openai-cookbook",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/image",
+        "url": "https://github.com/openai/openai-cookbook",
+        "date": "Recent (Trending)",
+        "stars": 671
+      },
+      {
+        "id": "4206d1",
+        "title": "antoniaci/blackbird",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption><",
+        "url": "https://github.com/antoniaci/blackbird",
+        "date": "Recent (Trending)",
+        "stars": 835
+      },
+      {
+        "id": "5fc099",
+        "title": "NVIDIA/Megatron-LM",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n\nMegatron-LM and Megatron Core",
+        "url": "https://github.com/NVIDIA/Megatron-LM",
+        "date": "Recent (Trending)",
+        "stars": 136
+      },
+      {
+        "id": "d948be",
+        "title": "datahub-project/datahub",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://datahub.com/?utm_source=github&utm_medium=readme&utm_campaign=",
+        "url": "https://github.com/datahub-project/datahub",
+        "date": "Recent (Trending)",
+        "stars": 68
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 56
+      },
+      {
+        "id": "7e74eb",
+        "title": "[Qwen] Paper page - InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry\n\nH",
+        "url": "https://huggingface.co/papers/2612.21257",
+        "date": "2026-12"
+      },
+      {
+        "id": "3e76e6",
+        "title": "[DeepSeek] Paper page - ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# ArcheOne-3D: Grounding Any 3D Object in the Wild\n\nDingkang Liang\n\n on Dec 15\n\n#3 Paper of ",
+        "url": "https://huggingface.co/papers/2612.19038",
+        "date": "2026-12"
+      },
+      {
+        "id": "f13145",
+        "title": "[DeepSeek] Paper page - Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration\n\nyang\n\nUpvote 2\n\n#",
+        "url": "https://huggingface.co/papers/2612.07094",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
