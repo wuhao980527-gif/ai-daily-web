@@ -32907,5 +32907,124 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 4项Papers动态。",
+    "news": [
+      {
+        "id": "7fdb3d",
+        "title": "aquasecurity/trivy",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][re",
+        "url": "https://github.com/aquasecurity/trivy",
+        "date": "Recent (Trending)",
+        "stars": 1079
+      },
+      {
+        "id": "e98709",
+        "title": "openai/openai-cookbook",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/image",
+        "url": "https://github.com/openai/openai-cookbook",
+        "date": "Recent (Trending)",
+        "stars": 715
+      },
+      {
+        "id": "4206d1",
+        "title": "antoniaci/blackbird",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption><",
+        "url": "https://github.com/antoniaci/blackbird",
+        "date": "Recent (Trending)",
+        "stars": 792
+      },
+      {
+        "id": "440df4",
+        "title": "ImranR98/Obtainium",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<!-- <div align=\"center\"><a href=\"https://github.com/Safouene1/support-palestine-banner/blob/master/",
+        "url": "https://github.com/ImranR98/Obtainium",
+        "date": "Recent (Trending)",
+        "stars": 298
+      },
+      {
+        "id": "387e6e",
+        "title": "vlang/v",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\" style=\"display:grid;place-items:center;\">\n<p>\n    <a href=\"https://vlang.io/\" ta",
+        "url": "https://github.com/vlang/v",
+        "date": "Recent (Trending)",
+        "stars": 58
+      },
+      {
+        "id": "7e74eb",
+        "title": "[Qwen] Paper page - InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry\n\nH",
+        "url": "https://huggingface.co/papers/2612.21257",
+        "date": "2026-12"
+      },
+      {
+        "id": "f13145",
+        "title": "[DeepSeek] Paper page - Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration\n\nyang\n\nUpvote 2\n\n#",
+        "url": "https://huggingface.co/papers/2612.07094",
+        "date": "2026-12"
+      },
+      {
+        "id": "e0205f",
+        "title": "[DeepSeek] Paper page - Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Operator Language Model: a world model of PDEs with the precision of numerical solvers\n\nQi",
+        "url": "https://huggingface.co/papers/2612.22806",
+        "date": "2026-12"
+      },
+      {
+        "id": "40658a",
+        "title": "[DeepSeek] Paper page - Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier",
+        "url": "https://huggingface.co/papers/2612.22854",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
