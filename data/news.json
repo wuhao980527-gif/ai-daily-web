@@ -33026,5 +33026,112 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "7fdb3d",
+        "title": "aquasecurity/trivy",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][re",
+        "url": "https://github.com/aquasecurity/trivy",
+        "date": "Recent (Trending)",
+        "stars": 1086
+      },
+      {
+        "id": "e98709",
+        "title": "openai/openai-cookbook",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/image",
+        "url": "https://github.com/openai/openai-cookbook",
+        "date": "Recent (Trending)",
+        "stars": 738
+      },
+      {
+        "id": "a34916",
+        "title": "lollipopkit/ServerBox",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "English | [简体中文](README_zh.md)\n\n<h2 align=\"center\">ServerBox</h2>\n\n<div align=\"center\">\n  <a href=\"h",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "date": "Recent (Trending)",
+        "stars": 113
+      },
+      {
+        "id": "4206d1",
+        "title": "antoniaci/blackbird",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption><",
+        "url": "https://github.com/antoniaci/blackbird",
+        "date": "Recent (Trending)",
+        "stars": 212
+      },
+      {
+        "id": "90f64c",
+        "title": "microsoft/onnxruntime",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\"><img width=\"50%\" src=\"docs/images/ONNX_Runtime_logo_dark.png\" /></p>\n\n**ONNX Runti",
+        "url": "https://github.com/microsoft/onnxruntime",
+        "date": "Recent (Trending)",
+        "stars": 69
+      },
+      {
+        "id": "7e74eb",
+        "title": "[Qwen] Paper page - InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry\n\nH",
+        "url": "https://huggingface.co/papers/2612.21257",
+        "date": "2026-12"
+      },
+      {
+        "id": "e0205f",
+        "title": "[DeepSeek] Paper page - Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Operator Language Model: a world model of PDEs with the precision of numerical solvers\n\nQi",
+        "url": "https://huggingface.co/papers/2612.22806",
+        "date": "2026-12"
+      },
+      {
+        "id": "40658a",
+        "title": "[DeepSeek] Paper page - Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier",
+        "url": "https://huggingface.co/papers/2612.22854",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
