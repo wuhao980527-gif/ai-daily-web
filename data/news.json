@@ -33228,5 +33228,88 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 1项Papers动态。",
+    "news": [
+      {
+        "id": "7fdb3d",
+        "title": "aquasecurity/trivy",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][re",
+        "url": "https://github.com/aquasecurity/trivy",
+        "date": "Recent (Trending)",
+        "stars": 1025
+      },
+      {
+        "id": "a34916",
+        "title": "lollipopkit/ServerBox",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "English | [简体中文](README_zh.md)\n\n<h2 align=\"center\">ServerBox</h2>\n\n<div align=\"center\">\n  <a href=\"h",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "date": "Recent (Trending)",
+        "stars": 166
+      },
+      {
+        "id": "90f64c",
+        "title": "microsoft/onnxruntime",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\"><img width=\"50%\" src=\"docs/images/ONNX_Runtime_logo_dark.png\" /></p>\n\n**ONNX Runti",
+        "url": "https://github.com/microsoft/onnxruntime",
+        "date": "Recent (Trending)",
+        "stars": 77
+      },
+      {
+        "id": "440df4",
+        "title": "ImranR98/Obtainium",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<!-- <div align=\"center\"><a href=\"https://github.com/Safouene1/support-palestine-banner/blob/master/",
+        "url": "https://github.com/ImranR98/Obtainium",
+        "date": "Recent (Trending)",
+        "stars": 338
+      },
+      {
+        "id": "867e8e",
+        "title": "invoke-ai/InvokeAI",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<!-- Images use absolute URLs because PyPI renders this file too. Sources: .github/readme/ -->\n\n<div",
+        "url": "https://github.com/invoke-ai/InvokeAI",
+        "date": "Recent (Trending)",
+        "stars": 119
+      },
+      {
+        "id": "9334b4",
+        "title": "[DeepSeek] Paper page - Looping Can Improve LLM Self-Assessment",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Looping Can Improve LLM Self-Assessment\n\nShiyu Ni\n\n#3 Paper of the day\n\nUpvote 16\n\n## Abst",
+        "url": "https://huggingface.co/papers/2612.36998",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
