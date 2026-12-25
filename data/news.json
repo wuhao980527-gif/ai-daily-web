@@ -33311,5 +33311,100 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 2项Papers动态。",
+    "news": [
+      {
+        "id": "7fdb3d",
+        "title": "aquasecurity/trivy",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][re",
+        "url": "https://github.com/aquasecurity/trivy",
+        "date": "Recent (Trending)",
+        "stars": 711
+      },
+      {
+        "id": "a34916",
+        "title": "lollipopkit/ServerBox",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "English | [简体中文](README_zh.md)\n\n<h2 align=\"center\">ServerBox</h2>\n\n<div align=\"center\">\n  <a href=\"h",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "date": "Recent (Trending)",
+        "stars": 187
+      },
+      {
+        "id": "591370",
+        "title": "containerd/containerd",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "![containerd banner light mode](https://raw.githubusercontent.com/cncf/artwork/master/projects/conta",
+        "url": "https://github.com/containerd/containerd",
+        "date": "Recent (Trending)",
+        "stars": 65
+      },
+      {
+        "id": "90f64c",
+        "title": "microsoft/onnxruntime",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\"><img width=\"50%\" src=\"docs/images/ONNX_Runtime_logo_dark.png\" /></p>\n\n**ONNX Runti",
+        "url": "https://github.com/microsoft/onnxruntime",
+        "date": "Recent (Trending)",
+        "stars": 83
+      },
+      {
+        "id": "31b59d",
+        "title": "openbq-org/OpenBB",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<br />\n<img src=\"https://github.com/OpenBB-finance/OpenBB/blob/develop/images/odp-light.svg?raw=true",
+        "url": "https://github.com/openbq-org/OpenBB",
+        "date": "Recent (Trending)",
+        "stars": 529
+      },
+      {
+        "id": "39eb0b",
+        "title": "[DeepSeek] Paper page - Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "# Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support\n## ",
+        "url": "https://huggingface.co/papers/2612.36623",
+        "date": "2026-12"
+      },
+      {
+        "id": "9334b4",
+        "title": "[DeepSeek] Paper page - Looping Can Improve LLM Self-Assessment",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Looping Can Improve LLM Self-Assessment\n\nShiyu Ni\n\n#3 Paper of the day\n\nUpvote 16\n\n## Abst",
+        "url": "https://huggingface.co/papers/2612.36998",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
