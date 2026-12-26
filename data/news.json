@@ -33406,5 +33406,76 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态。",
+    "news": [
+      {
+        "id": "6e7bfe",
+        "title": "electron/electron",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![Electron Logo](https://electronjs.org/images/electron-logo.svg)](https://electronjs.org)\n\n[![GitH",
+        "url": "https://github.com/electron/electron",
+        "date": "Recent (Trending)",
+        "stars": 273
+      },
+      {
+        "id": "daebb5",
+        "title": "wagtail/wagtail",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n    <picture>\n        <source media=\"(prefers-color-scheme: light)\" srcset=\".git",
+        "url": "https://github.com/wagtail/wagtail",
+        "date": "Recent (Trending)",
+        "stars": 142
+      },
+      {
+        "id": "7fdb3d",
+        "title": "aquasecurity/trivy",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<div align=\"center\">\n<img src=\"docs/imgs/logo.png\" width=\"200\">\n\n[![GitHub Release][release-img]][re",
+        "url": "https://github.com/aquasecurity/trivy",
+        "date": "Recent (Trending)",
+        "stars": 405
+      },
+      {
+        "id": "31b59d",
+        "title": "openbq-org/OpenBB",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<br />\n<img src=\"https://github.com/OpenBB-finance/OpenBB/blob/develop/images/odp-light.svg?raw=true",
+        "url": "https://github.com/openbq-org/OpenBB",
+        "date": "Recent (Trending)",
+        "stars": 506
+      },
+      {
+        "id": "b02b22",
+        "title": "deepspeedai/DeepSpeed",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![License Apache 2.0](https://badgen.net/badge/license/apache2.0/blue)](https://github.com/deepspee",
+        "url": "https://github.com/deepspeedai/DeepSpeed",
+        "date": "Recent (Trending)",
+        "stars": 70
+      }
+    ]
   }
 ]
