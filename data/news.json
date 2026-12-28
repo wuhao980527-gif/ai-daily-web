@@ -33560,5 +33560,88 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 1项Papers动态。",
+    "news": [
+      {
+        "id": "daebb5",
+        "title": "wagtail/wagtail",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n    <picture>\n        <source media=\"(prefers-color-scheme: light)\" srcset=\".git",
+        "url": "https://github.com/wagtail/wagtail",
+        "date": "Recent (Trending)",
+        "stars": 151
+      },
+      {
+        "id": "a34916",
+        "title": "lollipopkit/ServerBox",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "English | [简体中文](README_zh.md)\n\n<h2 align=\"center\">ServerBox</h2>\n\n<div align=\"center\">\n  <a href=\"h",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "date": "Recent (Trending)",
+        "stars": 195
+      },
+      {
+        "id": "b02b22",
+        "title": "deepspeedai/DeepSpeed",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![License Apache 2.0](https://badgen.net/badge/license/apache2.0/blue)](https://github.com/deepspee",
+        "url": "https://github.com/deepspeedai/DeepSpeed",
+        "date": "Recent (Trending)",
+        "stars": 74
+      },
+      {
+        "id": "6e7bfe",
+        "title": "electron/electron",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![Electron Logo](https://electronjs.org/images/electron-logo.svg)](https://electronjs.org)\n\n[![GitH",
+        "url": "https://github.com/electron/electron",
+        "date": "Recent (Trending)",
+        "stars": 301
+      },
+      {
+        "id": "c4fbc3",
+        "title": "nocodb/nocodb",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <div>\n        <a style=\"color:#36f\" href=\"https:",
+        "url": "https://github.com/nocodb/nocodb",
+        "date": "Recent (Trending)",
+        "stars": 113
+      },
+      {
+        "id": "26aa35",
+        "title": "[DeepSeek] Paper page - Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning\n\n",
+        "url": "https://huggingface.co/papers/2612.41432",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
