@@ -33726,5 +33726,112 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "daebb5",
+        "title": "wagtail/wagtail",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n    <picture>\n        <source media=\"(prefers-color-scheme: light)\" srcset=\".git",
+        "url": "https://github.com/wagtail/wagtail",
+        "date": "Recent (Trending)",
+        "stars": 154
+      },
+      {
+        "id": "b02b22",
+        "title": "deepspeedai/DeepSpeed",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![License Apache 2.0](https://badgen.net/badge/license/apache2.0/blue)](https://github.com/deepspee",
+        "url": "https://github.com/deepspeedai/DeepSpeed",
+        "date": "Recent (Trending)",
+        "stars": 62
+      },
+      {
+        "id": "6e7bfe",
+        "title": "electron/electron",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "[![Electron Logo](https://electronjs.org/images/electron-logo.svg)](https://electronjs.org)\n\n[![GitH",
+        "url": "https://github.com/electron/electron",
+        "date": "Recent (Trending)",
+        "stars": 271
+      },
+      {
+        "id": "f4dc78",
+        "title": "f/prompts.chat",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a href=\"https://prompts.chat\">\n    <picture>\n      <source media=\"(prefers-co",
+        "url": "https://github.com/f/prompts.chat",
+        "date": "Recent (Trending)",
+        "stars": 1352
+      },
+      {
+        "id": "c4fbc3",
+        "title": "nocodb/nocodb",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <div>\n        <a style=\"color:#36f\" href=\"https:",
+        "url": "https://github.com/nocodb/nocodb",
+        "date": "Recent (Trending)",
+        "stars": 84
+      },
+      {
+        "id": "01a0ca",
+        "title": "[Meta] Paper page - Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Learning Transferable Interaction Capabilities in Omni-modal LLMs\n\nXingrui Wang\n\n on Dec 2",
+        "url": "https://huggingface.co/papers/2612.31986",
+        "date": "2026-12"
+      },
+      {
+        "id": "26aa35",
+        "title": "[DeepSeek] Paper page - Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning\n\n",
+        "url": "https://huggingface.co/papers/2612.41432",
+        "date": "2026-12"
+      },
+      {
+        "id": "a66aa6",
+        "title": "[DeepSeek] Paper page - MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# MemGist: Towards Autonomous Hybrid Memory for Large Language Models\n\nSunhao Dai\n\n on Dec 3",
+        "url": "https://huggingface.co/papers/2612.45943",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
