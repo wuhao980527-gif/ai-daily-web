@@ -33833,5 +33833,112 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 3项Papers动态。",
+    "news": [
+      {
+        "id": "f4dc78",
+        "title": "f/prompts.chat",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a href=\"https://prompts.chat\">\n    <picture>\n      <source media=\"(prefers-co",
+        "url": "https://github.com/f/prompts.chat",
+        "date": "Recent (Trending)",
+        "stars": 1326
+      },
+      {
+        "id": "a34916",
+        "title": "lollipopkit/ServerBox",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "English | [简体中文](README_zh.md)\n\n<h1 align=\"center\">ServerBox</h1>\n\n<div align=\"center\">\n  <a href=\"h",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "date": "Recent (Trending)",
+        "stars": 147
+      },
+      {
+        "id": "e02354",
+        "title": "servo/servo",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# The Servo Parallel Browser Engine Project\n\nServo is a prototype web browser engine written in the\n",
+        "url": "https://github.com/servo/servo",
+        "date": "Recent (Trending)",
+        "stars": 175
+      },
+      {
+        "id": "bb3795",
+        "title": "apache/hertzbeat",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://hertzbeat.apache.org\">\n     <img alt=\"hertzbeat\" src=\"/home/st",
+        "url": "https://github.com/apache/hertzbeat",
+        "date": "Recent (Trending)",
+        "stars": 142
+      },
+      {
+        "id": "90f64c",
+        "title": "microsoft/onnxruntime",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\"><img width=\"50%\" src=\"docs/images/ONNX_Runtime_logo_dark.png\" /></p>\n\n**ONNX Runti",
+        "url": "https://github.com/microsoft/onnxruntime",
+        "date": "Recent (Trending)",
+        "stars": 94
+      },
+      {
+        "id": "01a0ca",
+        "title": "[Meta] Paper page - Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Learning Transferable Interaction Capabilities in Omni-modal LLMs\n\nXingrui Wang\n\n on Dec 2",
+        "url": "https://huggingface.co/papers/2612.31986",
+        "date": "2026-12"
+      },
+      {
+        "id": "26aa35",
+        "title": "[DeepSeek] Paper page - Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning\n\n",
+        "url": "https://huggingface.co/papers/2612.41432",
+        "date": "2026-12"
+      },
+      {
+        "id": "a66aa6",
+        "title": "[DeepSeek] Paper page - MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# MemGist: Towards Autonomous Hybrid Memory for Large Language Models\n\nSunhao Dai\n\n on Dec 3",
+        "url": "https://huggingface.co/papers/2612.45943",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
