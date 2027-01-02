@@ -34059,5 +34059,124 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "summary": "今日AI领域呈现多维度进展，涵盖5项GitHub动态, 4项Papers动态。",
+    "news": [
+      {
+        "id": "a6f6ce",
+        "title": "openai/whisper",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# Whisper\n\n[[Blog]](https://openai.com/blog/whisper)\n[[Paper]](https://arxiv.org/abs/2212.04356)\n[[M",
+        "url": "https://github.com/openai/whisper",
+        "date": "Recent (Trending)",
+        "stars": 1738
+      },
+      {
+        "id": "e02354",
+        "title": "servo/servo",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "# The Servo Parallel Browser Engine Project\n\nServo is a prototype web browser engine written in the\n",
+        "url": "https://github.com/servo/servo",
+        "date": "Recent (Trending)",
+        "stars": 186
+      },
+      {
+        "id": "90f64c",
+        "title": "microsoft/onnxruntime",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\"><img width=\"50%\" src=\"docs/images/ONNX_Runtime_logo_dark.png\" /></p>\n\n**ONNX Runti",
+        "url": "https://github.com/microsoft/onnxruntime",
+        "date": "Recent (Trending)",
+        "stars": 93
+      },
+      {
+        "id": "f4dc78",
+        "title": "f/prompts.chat",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<h1 align=\"center\">\n  <a href=\"https://prompts.chat\">\n    <picture>\n      <source media=\"(prefers-co",
+        "url": "https://github.com/f/prompts.chat",
+        "date": "Recent (Trending)",
+        "stars": 557
+      },
+      {
+        "id": "bb3795",
+        "title": "apache/hertzbeat",
+        "source": "GitHub",
+        "tags": [
+          "#AI",
+          "#GitHub"
+        ],
+        "summary": "<p align=\"center\">\n  <a href=\"https://hertzbeat.apache.org\">\n     <img alt=\"hertzbeat\" src=\"/home/st",
+        "url": "https://github.com/apache/hertzbeat",
+        "date": "Recent (Trending)",
+        "stars": 139
+      },
+      {
+        "id": "01a0ca",
+        "title": "[Meta] Paper page - Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Learning Transferable Interaction Capabilities in Omni-modal LLMs\n\nXingrui Wang\n\n on Dec 2",
+        "url": "https://huggingface.co/papers/2612.31986",
+        "date": "2026-12"
+      },
+      {
+        "id": "b9d23b",
+        "title": "[DeepSeek] Paper page - Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs\n\nGuy Laban\n\n",
+        "url": "https://huggingface.co/papers/2612.21216",
+        "date": "2026-12"
+      },
+      {
+        "id": "35852e",
+        "title": "[DeepSeek] Paper page - Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Question",
+        "url": "https://huggingface.co/papers/2612.49042",
+        "date": "2026-12"
+      },
+      {
+        "id": "a66aa6",
+        "title": "[DeepSeek] Paper page - MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+        "source": "Papers",
+        "tags": [
+          "#AI",
+          "#Papers"
+        ],
+        "summary": "Papers\n\n# MemGist: Towards Autonomous Hybrid Memory for Large Language Models\n\nSunhao Dai\n\n on Dec 3",
+        "url": "https://huggingface.co/papers/2612.45943",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
